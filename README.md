@@ -1,4 +1,4 @@
-<!-- Dynamic Header Banner -->
+<!-- Header Banner -->
 <p align="center">
   <img src="./banner.webp" alt="Abul Hasan Banner" width="100%" />
 </p>
@@ -10,30 +10,116 @@
   </a>
 </p>
 
----
-
-### 👨‍💻 About Me
-
-I am a **Full-Stack Web Developer** based in **Barishal, Bangladesh**, focused on building fast, responsive, and user-centric web applications. I enjoy solving real-world problems through clean architecture, type-safe code, and modern UI/UX design.
-
-- 🔭 **Currently working on:** **HireLoop** — A modern full-stack job portal built with Next.js, TypeScript, Express.js, and MongoDB.
-- 🚀 **Core Expertise:** End-to-end web development using Next.js (App Router), TypeScript, RESTful APIs, and secure authentication workflows.
-- 🌱 **Focus Areas:** Scalable backend architecture, performance optimization, and clean component design.
-- ⚡ **Workflow:** Writing clean ES6+ JavaScript/TypeScript, version control with Git/GitHub, and seamless cloud deployments on Vercel.
+<p align="center">
+  <a href="https://linkedin.com/in/mhabulhasan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hasan.bpb98@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Location-Barishal%2C%20Bangladesh-38BDF8?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=nirjhonhasan&style=flat-square&color=38BDF8&label=Profile+Views" alt="Profile views" />
+</p>
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 👨‍💻 About Me
 
-<p align="left">
+I'm a **Full-Stack Web Developer** from **Barishal, Bangladesh** 🇧🇩, building fast, responsive and user-centric web applications. I love solving real-world problems with clean architecture, type-safe code and modern UI/UX.
+
+```js
+const abulHasan = {
+  role: "Full-Stack Web Developer",
+  location: "Barishal, Bangladesh",
+  stack: ["Next.js", "React", "TypeScript", "Node.js", "Express", "MongoDB"],
+  focus: ["Scalable backends", "Secure auth", "Payments", "Performance"],
+  currentlyBuilding: "HireLoop — a modern full-stack job portal",
+};
+```
+
+- 🏡 **Latest launch:** **Estate Zone**, a full-stack real estate platform with Stripe payments ([live demo](https://estate-zone-omega.vercel.app))
+- 🔭 **Currently building:** **HireLoop**, a job portal with Next.js, TypeScript, Express.js and MongoDB
+- 🚀 **Core expertise:** Next.js App Router, REST APIs, JWT/role-based auth, payment integration
+- ⚡ **Workflow:** clean ES6+/TypeScript, Git & GitHub, cloud deploys on Vercel
+
+---
+
+## 🌟 Project Spotlight — Estate Zone
+
+<table>
+<tr>
+<td>
+
+### 🏡 Estate Zone
+**A full-stack real estate platform for Bangladesh: buy, rent or book a visit, then pay online.**
+
+- 🔍 Search and filter homes by city, category, price and bedrooms
+- 🔐 Email and Google sign-in with **customer and admin roles**
+- 📅 Visit / buy / rent requests → admin approval → **Stripe** payment
+- 💳 Custom Stripe checkout (10% booking money or the first month's rent) and webhooks
+- 📊 Admin dashboard: properties, bookings, users, messages and transactions (revenue net of refunds, CSV export)
+- 🛡️ JWT-secured Express API and route protection with Next.js `proxy`
+- 🎬 Page transitions, scroll animations, responsive down to 320px
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Better_Auth_(JWT)-1E293B?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+</p>
+
+<p>
+  <a href="https://estate-zone-omega.vercel.app"><img src="https://img.shields.io/badge/🚀_Live_Demo-D4A017?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://github.com/nirjhonhasan/estate-zone"><img src="https://img.shields.io/badge/Frontend_Code-181717?style=for-the-badge&logo=github" alt="Frontend Code" /></a>
+  <a href="https://github.com/nirjhonhasan/estate-zone-server"><img src="https://img.shields.io/badge/Backend_Code-181717?style=for-the-badge&logo=github" alt="Backend Code" /></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Featured Projects
+
+| | Project | Description | Tech Stack |
+| :---: | :--- | :--- | :--- |
+| 🏡 | **[Estate Zone](https://estate-zone-omega.vercel.app)** | Real estate platform with property search, booking requests, Stripe payments and an admin dashboard. | `Next.js` `React` `Express.js` `MongoDB` `Stripe` `Better Auth` |
+| 💼 | **HireLoop** | Full-stack job portal with role-based authentication, job listings and application tracking. *(in progress)* | `Next.js` `TypeScript` `Express.js` `MongoDB` `Shadcn UI` `Better Auth` |
+| 🛒 | **Bazar Dor** | E-commerce and real-time market price tracking platform for daily essentials. | `Next.js` `TypeScript` `MongoDB` `Tailwind CSS` |
+| 🎙️ | **Studio Tech** | Studio booking web app with slot availability and user management. | `React` `Next.js` `Node.js` `MongoDB` |
+| 🏋️ | **FitLog** | Workout and fitness tracking app with customizable routine management. | `Next.js` `TypeScript` `Tailwind CSS` `MongoDB` |
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+**Languages**
+<p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+</p>
+
+**Frontend**
+<p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+</p>
+
+**Backend, Database & Auth**
+<p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+</p>
+
+**Tools & Deployment**
+<p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
@@ -44,18 +130,7 @@ I am a **Full-Stack Web Developer** based in **Barishal, Bangladesh**, focused o
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **HireLoop** | Full-stack job portal platform with role-based authentication, job listings, and application tracking. | `Next.js` `TypeScript` `Express.js` `MongoDB` `Shadcn UI` `Better Auth` |
-| **Bazar Dor** | E-commerce and real-time market price tracking platform tailored for daily essentials. | `Next.js` `TypeScript` `MongoDB` `Tailwind CSS` |
-| **Studio Tech** | Dynamic studio booking web application featuring slot availability and user management. | `React` `Next.js` `Node.js` `MongoDB` |
-| **FitLog** | Full-stack workout and fitness tracking app with customizable routine management. | `Next.js` `TypeScript` `Tailwind CSS` `MongoDB` |
-
----
-
-### 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
   <img height="175em" src="https://github-readme-stats.vercel.app/api?username=nirjhonhasan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="GitHub Stats" />
@@ -68,21 +143,17 @@ I am a **Full-Stack Web Developer** based in **Barishal, Bangladesh**, focused o
 
 ---
 
-### 🤝 Connect With Me
+## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/nirjhonhasan" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/mhabulhasan" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hasan.bpb98@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<p align="center">
+  <a href="https://github.com/nirjhonhasan" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/mhabulhasan" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hasan.bpb98@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<!-- Dynamic Footer Wave -->
+<p align="center"><i>💡 Open to collaborations and full-stack opportunities. Let's build something great!</i></p>
+
+<!-- Footer Wave -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />
 </p>
